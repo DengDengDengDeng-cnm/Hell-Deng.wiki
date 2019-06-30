@@ -13,8 +13,7 @@
 
 # 其他参考资料：
 ### 导师评价网： https://www.mysupervisor.org/viewtopic.php?f=4626&t=45873&sid=37931e8dd9dd82c0e36c43c6e5dcc0fa
-### 百度学术：
-      邓：http://xueshu.baidu.com/scholarID/CN-BC732T2J
-     张：http://xueshu.baidu.com/scholarID/CN-B373PNVJ
-     郭：http://xueshu.baidu.com/scholarID/CN-BD742A1J
+### 百度学术-邓：http://xueshu.baidu.com/scholarID/CN-BC732T2J
+### 百度学术-张：http://xueshu.baidu.com/scholarID/CN-B373PNVJ
+### 百度学术-郭：http://xueshu.baidu.com/scholarID/CN-BD742A1J
 ### 知乎-羲和计划：https://www.zhihu.com/question/24234419
